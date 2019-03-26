@@ -2,7 +2,7 @@
 
 This wiki is for the development documentation of the next generation of the Virtual Universe virtual world architecture.  The Virtual Universe Opensource Project Arm is owned and operated by the Second Galaxy Development Team.
 
-**# Special Notice
+**# Special Notice**
 
 The source code in this repository is not intended for a production level grid or standalone simulator.  It should only be used for local testing.
 
